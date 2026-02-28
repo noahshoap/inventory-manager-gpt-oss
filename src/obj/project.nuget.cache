@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ocu/hKXfSow=",
+  "success": true,
+  "projectFilePath": "/mnt/c/Users/noahs/Desktop/InventoryManager/src/src.csproj",
+  "expectedPackageFiles": [
+    "/home/noah/.nuget/packages/nredisstack/1.3.0/nredisstack.1.3.0.nupkg.sha512",
+    "/home/noah/.nuget/packages/pipelines.sockets.unofficial/2.2.8/pipelines.sockets.unofficial.2.2.8.nupkg.sha512",
+    "/home/noah/.nuget/packages/stackexchange.redis/2.9.17/stackexchange.redis.2.9.17.nupkg.sha512"
+  ],
+  "logs": []
+}
